@@ -1,0 +1,37 @@
+.header{
+    max-width: 900px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin:20px auto 0 auto;
+    padding-inline: 15px;
+}
+.menu{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: dimgrey;
+    font-weight: 500;
+}
+
+.icon{
+    color: #53c60b;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.container{
+    min-height: 1000px;
+}
+
+.footer{
+    background-color: #53c60b;
+    padding: 10px 0 ;
+    text-align: center;
+    color: #fff;
+    margin-top: 30px;
+}
+
+.footer a {
+    margin-right: 10px;
+}

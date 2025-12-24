@@ -1,0 +1,22 @@
+.container{
+    max-width: 900px;
+    margin: auto;
+    margin-top: 100px;
+    margin-bottom: 70px;
+    padding-inline: 15px;
+}
+
+.subContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.container h2 {
+    border-bottom: 4px solid #53c60b;
+    width: fit-content;
+    margin-bottom: 50px;
+    font-size: 1.9rem;
+}
